@@ -1,5 +1,182 @@
 [
  {
+  "id": "2026-12-14",
+  "date": "December 14, 2026",
+  "weekRange": "Dec 7 - Dec 13",
+  "dayName": "Weekly",
+  "storyCount": 3,
+  "top3": [
+   "Salesforce and Google launched Geminiforce Dec 9: Salesforce in Gemini is beta, Tableau in Gemini available now, Gemini in Slack coming soon; pricing not disclosed.",
+   "Dentsu forecasts retail media at $196.7B in 2027, up 12.9%, passing total TV at $179.0B; US retail media grows 16.7%.",
+   "Adweek-cited NewtonX study: 59% of buyers feel pressured to buy retail ads, with search budgets funding 2027 retail media; full figures paywalled."
+  ],
+  "review": "A quiet week before the holidays. The signal is about where buyers' time and money go next: Salesforce data is moving into Google's Gemini agent under existing Salesforce permissions, and forecasts put retail media above TV in 2027 while buyers say they feel pushed into it. Agency, identity and HR tracks had nothing fresh.",
+  "ticker": [
+   "SALESFORCE: SALESFORCE AND GOOGLE LAUNCH GEMINIFORCE, PUTTING SALESFORCE, SLACK AND TABLEAU INSIDE THE GEMINI AGENT",
+   "RETAIL MEDIA: DENTSU: GLOBAL RETAIL MEDIA HITS $196.7B IN 2027, UP 12.9%, OVERTAKING TOTAL TV",
+   "RETAIL MEDIA: NEWTONX STUDY: 59% OF BUYERS FEEL PRESSURED TO BUY RETAIL ADS; SEARCH BUDGETS FUND 2027"
+  ],
+  "empty": [
+   "Agency",
+   "Identity",
+   "HR & L&D"
+  ],
+  "watchlist": [
+   {
+    "date": "Dec 15-17",
+    "item": "Microsoft Entra deep-dive webinar series (agent identity, passkeys)",
+    "due": "2026-12-17"
+   },
+   {
+    "date": "Dec 2026",
+    "item": "Entra Agent ID rollout for connected platforms (including Agentforce) expected to complete (per Microsoft)",
+    "due": "2026-12-31"
+   },
+   {
+    "date": "Dec 31, 2026",
+    "item": "Amazon retires legacy Sponsored Ads and DSP reports in favor of unified reporting (per RMIQ guide, secondary)",
+    "due": "2026-12-31"
+   },
+   {
+    "date": "Late Dec 2026",
+    "item": "Kroger-Albertsons post-trial divestiture reports expected to take about seven weeks; ruling date not reported",
+    "due": "2026-12-31"
+   },
+   {
+    "date": "Late 2026",
+    "item": "Fuller Sana availability in Gemini Enterprise, Copilot, Teams, Slack; Sana MCP for Copilot early access (per Workday)",
+    "due": "2026-12-31"
+   },
+   {
+    "date": "Feb 1, 2027",
+    "item": "Microsoft-provided SMS and voice authentication in Entra retires; move to a third-party provider",
+    "due": "2027-02-01"
+   },
+   {
+    "date": "Feb 23, 2027",
+    "item": "Workday fiscal 2027 Q4 results and formal fiscal 2028 guidance (date per Public.com)",
+    "due": "2027-02-23"
+   },
+   {
+    "date": "Winter 2026",
+    "item": "Koa CRM reasoning model targeted GA",
+    "due": "2027-03-20"
+   },
+   {
+    "date": "Q1 2027",
+    "item": "Workday Sana Concierge GA expected (per management on Nov 24 call, via third-party summary)",
+    "due": "2027-03-31"
+   },
+   {
+    "date": "TBD",
+    "item": "Whether Kroger resumes naming Kroger Precision Marketing and reporting a dollar base for Retail Media - not stated in Q3 materials",
+    "due": null
+   },
+   {
+    "date": "TBD",
+    "item": "Effective date for Salesforce Flex Credit charges on MCP and API calls - not stated",
+    "due": null
+   },
+   {
+    "date": "TBD",
+    "item": "Geminiforce: GA dates and pricing for Salesforce in Gemini and Gemini in Slack",
+    "due": null
+   }
+  ],
+  "tracks": {
+   "retail": [
+    {
+     "stripe": "#E03E2D",
+     "catClr": "#991B1B",
+     "cbg": "#FFF8EC",
+     "cbdr": "#F5A623",
+     "clbl": "KPM",
+     "clblclr": "#C07D00",
+     "ctxtclr": "#7A5A00",
+     "cat": "Forecast",
+     "src": "PPC Land (citing Dentsu ad spend forecast)",
+     "url": "https://ppc.land/dentsu-raises-its-2026-ad-growth-forecast-to-6-5-after-a-year-of-spectacle/",
+     "d": "2026-12-07",
+     "date": "Dec 7, 2026",
+     "fresh": true,
+     "score": 7,
+     "sclr": "#D97706",
+     "flag": "secondary",
+     "hed": "Dentsu: global retail media hits $196.7B in 2027, up 12.9%, overtaking total TV",
+     "ctxt": "Third-party sizing KPM sales can cite: US retail media growth of 16.7% outpaces search and social, supporting 2027 budget conversations with CPGs.",
+     "act": "",
+     "pts": [
+      "Retail media 2026: $174.3B, up 14.8%. 2027: $196.7B vs total TV $179.0B.",
+      "US 2027 ad spend $448.4B, up 6.4%; within US digital, retail media +16.7%, paid search +12.3%, social +10.4%.",
+      "Global 2026 growth raised to 6.5% from 5.0% in May; 2027 at 6.3% to $1.16T.",
+      "WPP Media's Dec 7 forecast differs: 11.0% for 2026, 8.5% for 2027."
+     ],
+     "sum": "Retail media 2026: $174.3B, up 14.8%. 2027: $196.7B vs total TV $179.0B. US 2027 ad spend $448.4B, up 6.4%; within US digital, retail media +16.7%, paid search +12.3%, social +10.4%. Global 2026 growth raised to 6.5% from 5.0% in May; 2027 at 6.3% to $1.16T. WPP Media's Dec 7 forecast differs: 11.0% for 2026, 8.5% for 2027."
+    },
+    {
+     "stripe": "#E03E2D",
+     "catClr": "#991B1B",
+     "cbg": "#FFF8EC",
+     "cbdr": "#F5A623",
+     "clbl": "KPM",
+     "clblclr": "#C07D00",
+     "ctxtclr": "#7A5A00",
+     "cat": "Research",
+     "src": "Adweek (citing NewtonX)",
+     "url": "https://www.adweek.com/commerce/search-is-footing-retail-medias-bill-in-2027/",
+     "d": "2026-12-08",
+     "date": "Dec 8, 2026",
+     "fresh": true,
+     "score": 6,
+     "sclr": "#D97706",
+     "flag": "excerpt",
+     "hed": "NewtonX study: 59% of buyers feel pressured to buy retail ads; search budgets fund 2027",
+     "ctxt": "Buyer fatigue risk for KPM: if retail media is funded from search and bought under pressure, proof of incrementality decides renewals.",
+     "act": "",
+     "pts": [
+      "59% of buyers feel pressured to buy retail ads, per NewtonX research for Adweek.",
+      "Headline says search is footing retail media's 2027 bill; spend figures behind paywall, not disclosed here.",
+      "Kroger not mentioned in the visible text."
+     ],
+     "sum": "59% of buyers feel pressured to buy retail ads, per NewtonX research for Adweek. Headline says search is footing retail media's 2027 bill; spend figures behind paywall, not disclosed here. Kroger not mentioned in the visible text."
+    }
+   ],
+   "agency": [],
+   "sf": [
+    {
+     "stripe": "#0176D3",
+     "catClr": "#0176D3",
+     "cbg": "#EBF4FF",
+     "cbdr": "#0176D3",
+     "clbl": "SF",
+     "clblclr": "#0176D3",
+     "ctxtclr": "#004D99",
+     "cat": "Partnership",
+     "src": "Google Cloud Press Corner (Salesforce and Google release)",
+     "url": "https://www.googlecloudpresscorner.com/2026-12-09-Google-Cloud-and-Salesforce-Launch-Geminiforce-so-Sellers-Can-Prep,-Pitch,-and-Follow-Up-Without-Switching-Apps",
+     "d": "2026-12-09",
+     "date": "Dec 9, 2026",
+     "fresh": true,
+     "score": 8,
+     "sclr": "#D97706",
+     "flag": "primary",
+     "hed": "Salesforce and Google launch Geminiforce, putting Salesforce, Slack and Tableau inside the Gemini agent",
+     "ctxt": "KPM sellers on Media Cloud could work CRM records from Gemini; another AI surface writing to Salesforce that needs permission and admin governance review.",
+     "act": "Check whether KPM's Google Workspace tenant can enable the beta.",
+     "pts": [
+      "Salesforce in Gemini: beta now. Tableau in Gemini: available now. Gemini in Slack: coming soon. No GA dates or pricing disclosed.",
+      "Each Salesforce update is approved by the employee before saving, in line with their Salesforce permissions.",
+      "Tableau queries keep row-level security and semantic layer; a dedicated admin console governs every agent.",
+      "KPMG named strategic design partner; Agentforce not mentioned in the release."
+     ],
+     "sum": "Salesforce in Gemini: beta now. Tableau in Gemini: available now. Gemini in Slack: coming soon. No GA dates or pricing disclosed. Each Salesforce update is approved by the employee before saving, in line with their Salesforce permissions. Tableau queries keep row-level security and semantic layer; a dedicated admin console governs every agent. KPMG named strategic design partner; Agentforce not mentioned in the release."
+    }
+   ],
+   "iam": [],
+   "hr": []
+  }
+ },
+ {
   "id": "2026-12-07",
   "date": "December 7, 2026",
   "weekRange": "Nov 30 - Dec 6",
